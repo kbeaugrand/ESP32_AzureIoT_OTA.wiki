@@ -1,3 +1,4 @@
+# Create an IoT hub
 
 This section describes how to create an IoT hub using the [Azure portal](https://portal.azure.com).
 
