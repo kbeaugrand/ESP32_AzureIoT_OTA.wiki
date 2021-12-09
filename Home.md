@@ -1,4 +1,4 @@
-# Welcome to the ESP32_AzureIoT_OTA wiki
+# Welcome to the ESP32 AzureIoT OTA wiki
 
 ## Prerequisites
 
